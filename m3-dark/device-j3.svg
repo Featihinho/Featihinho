@@ -10,6 +10,13 @@
   <text x="86" y="37" fill="#E6E0E9" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="600">Galaxy J3 (2016)</text>
   <text x="86" y="56" fill="#CAC4D0" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">j3x3g · SM-J320H</text>
 
+  <!-- Minik M3 Süsler -->
+  <path d="M674 45 Q674 51 680 51 Q674 51 674 57 Q674 51 668 51 Q674 51 674 45 Z" fill="#D0BCFF" />
+  <g transform="translate(652, 33) scale(0.32)">
+    <path d="M 26.5 0 C 26.5 10, 29.5 17.9, 23.7 23.7 C 17.9 29.5, 10 26.5, 0 26.5 C -10 26.5, -17.9 29.5, -23.7 23.7 C -29.5 17.9, -26.5 10, -26.5 0 C -26.5 -10, -29.5 -17.9, -23.7 -23.7 C -17.9 -29.5, -10 -26.5, 0 -26.5 C 10 -26.5, 17.9 -29.5, 23.7 -23.7 C 29.5 -17.9, 26.5 -10, 26.5 0 Z" fill="#5D2A63" />
+  </g>
+  <circle cx="686" cy="29" r="3.2" fill="#C4F1A8" />
+
   <rect x="706" y="25" width="110" height="30" rx="15" fill="#2B2930" />
   <text x="761" y="44" fill="#F6B0F2" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" text-anchor="middle">SPRD SC8830</text>
 </svg>

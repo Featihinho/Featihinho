@@ -1,0 +1,54 @@
+<svg width="840" height="172" viewBox="0 0 840 172" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="840" height="172" rx="28" fill="#1D1B20" />
+
+  <!-- Sol: Rozet & Tipografi -->
+  <rect x="36" y="28" width="168" height="26" rx="13" fill="#2B2930" />
+  <path d="M51 35 Q51 41 57 41 Q51 41 51 47 Q51 41 45 41 Q51 41 51 35 Z" fill="#F6B0F2" />
+  <text x="64" y="45" fill="#D0BCFF" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">ANDROID DEVELOPER</text>
+
+  <text x="36" y="100" fill="#E6E0E9" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Featihinho</text>
+  <text x="36" y="132" fill="#CAC4D0" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="400">Just a guy building Custom ROMs and breaking stuff :)</text>
+
+  <!-- Sağ: Ana 8-Sided Wavy Cookie + Android -->
+  <g transform="translate(726, 88) scale(1.12)">
+    <path d="M 39.2 0 C 39.2 4.8, 32.1 8.4, 30.3 12.6 C 28.5 16.8, 31.1 24.3, 27.7 27.7 C 24.3 31.1, 16.8 28.5, 12.6 30.3 C 8.4 32.1, 4.8 39.2, 0 39.2 C -4.8 39.2, -8.4 32.1, -12.6 30.3 C -16.8 28.5, -24.3 31.1, -27.7 27.7 C -31.1 24.3, -28.5 16.8, -30.3 12.6 C -32.1 8.4, -39.2 4.8, -39.2 0 C -39.2 -4.8, -32.1 -8.4, -30.3 -12.6 C -28.5 -16.8, -31.1 -24.3, -27.7 -27.7 C -24.3 -31.1, -16.8 -28.5, -12.6 -30.3 C -8.4 -32.1, -4.8 -39.2, 0 -39.2 C 4.8 -39.2, 8.4 -32.1, 12.6 -30.3 C 16.8 -28.5, 24.3 -31.1, 27.7 -27.7 C 31.1 -24.3, 28.5 -16.8, 30.3 -12.6 C 32.1 -8.4, 39.2 -4.8, 39.2 0 Z" fill="#D0BCFF" />
+  </g>
+  <path d="M 709 97 A 17 17 0 0 1 743 97 Z" fill="#381E72" />
+  <circle cx="719" cy="89.5" r="2" fill="#D0BCFF" />
+  <circle cx="733" cy="89.5" r="2" fill="#D0BCFF" />
+  <line x1="717.5" y1="81.5" x2="713" y2="74" stroke="#381E72" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="734.5" y1="81.5" x2="739" y2="74" stroke="#381E72" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Minik Obje 1: Pembe 4-Sided Cookie + Parıltı -->
+  <g transform="translate(644, 52) scale(0.62)">
+    <path d="M 26.5 0 C 26.5 10, 29.5 17.9, 23.7 23.7 C 17.9 29.5, 10 26.5, 0 26.5 C -10 26.5, -17.9 29.5, -23.7 23.7 C -29.5 17.9, -26.5 10, -26.5 0 C -26.5 -10, -29.5 -17.9, -23.7 -23.7 C -17.9 -29.5, -10 -26.5, 0 -26.5 C 10 -26.5, 17.9 -29.5, 23.7 -23.7 C 29.5 -17.9, 26.5 -10, 26.5 0 Z" fill="#F6B0F2" />
+  </g>
+  <path d="M644 43.5 Q644 52 652.5 52 Q644 52 644 60.5 Q644 52 635.5 52 Q644 52 644 43.5 Z" fill="#4A174F" />
+
+  <!-- Minik Obje 2: Pastel Yeşil Eğik Terminal Hapı -->
+  <g transform="rotate(-10 636 120)">
+    <rect x="614" y="104" width="44" height="32" rx="16" fill="#C4F1A8" />
+    <path d="M627 115.5 L633 120 L627 124.5" stroke="#1E3712" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="636" y1="124.5" x2="644" y2="124.5" stroke="#1E3712" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Minik Obje 3: Mor Elmas (Diamond) -->
+  <g transform="translate(794, 48)">
+    <path d="M 0 -14 C 3 -14, 12 -3, 12 0 C 12 3, 3 14, 0 14 C -3 14, -12 3, -12 0 C -12 -3, -3 -14, 0 -14 Z" fill="#4F378B" />
+    <circle cx="0" cy="0" r="3" fill="#EADDFF" />
+  </g>
+
+  <!-- Minik Obje 4: Mürdüm Kemer (Arch) + Şimşek -->
+  <g transform="translate(794, 124) scale(0.72)">
+    <path d="M -25 2 A 25 25 0 0 1 25 2 L 25 16 Q 25 24 17 24 L -17 24 Q -25 24 -25 16 Z" fill="#5D2A63" />
+    <path d="M 2 -11 L -7 2 H 0 L -2 13 L 7 0 H 0 Z" fill="#FFD6FA" stroke="#FFD6FA" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+
+  <!-- Uçuşan Mikro M3 Süsler -->
+  <path d="M592 74 Q592 82 600 82 Q592 82 592 90 Q592 82 584 82 Q592 82 592 74 Z" fill="#D0BCFF" />
+  <path d="M760 141 Q760 147 766 147 Q760 147 760 153 Q760 147 754 147 Q760 147 760 141 Z" fill="#EADDFF" />
+  <rect x="580" y="124" width="15" height="7" rx="3.5" fill="#4F378B" transform="rotate(25 587.5 127.5)" />
+  <circle cx="676" cy="144" r="4.5" fill="#F6B0F2" />
+  <circle cx="688" cy="30" r="3.5" fill="#C4F1A8" />
+  <circle cx="814" cy="84" r="3" fill="#F6B0F2" />
+</svg>
