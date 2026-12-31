@@ -1,0 +1,24 @@
+<svg width="270" height="72" viewBox="0 0 270 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="270" height="72" rx="36" fill="#D0BCFF" />
+
+  <!-- Sol: 8-Sided Wavy Cookie + LineageOS İkonu -->
+  <g transform="translate(38, 36) scale(0.54)">
+    <path d="M 39.2 0 C 39.2 4.8, 32.1 8.4, 30.3 12.6 C 28.5 16.8, 31.1 24.3, 27.7 27.7 C 24.3 31.1, 16.8 28.5, 12.6 30.3 C 8.4 32.1, 4.8 39.2, 0 39.2 C -4.8 39.2, -8.4 32.1, -12.6 30.3 C -16.8 28.5, -24.3 31.1, -27.7 27.7 C -31.1 24.3, -28.5 16.8, -30.3 12.6 C -32.1 8.4, -39.2 4.8, -39.2 0 C -39.2 -4.8, -32.1 -8.4, -30.3 -12.6 C -28.5 -16.8, -31.1 -24.3, -27.7 -27.7 C -24.3 -31.1, -16.8 -28.5, -12.6 -30.3 C -8.4 -32.1, -4.8 -39.2, 0 -39.2 C 4.8 -39.2, 8.4 -32.1, 12.6 -30.3 C 16.8 -28.5, 24.3 -31.1, 27.7 -27.7 C 31.1 -24.3, 28.5 -16.8, 30.3 -12.6 C 32.1 -8.4, 39.2 -4.8, 39.2 0 Z" fill="#381E72" />
+  </g>
+  <path d="M 27.5 38 Q 38 29.5 48.5 38" stroke="#EADDFF" stroke-width="2.1" stroke-linecap="round" />
+  <circle cx="27.5" cy="38" r="2.3" fill="#EADDFF" />
+  <circle cx="48.5" cy="38" r="2.3" fill="#EADDFF" />
+  <circle cx="38" cy="34.2" r="3.4" fill="#EADDFF" />
+
+  <!-- Metin -->
+  <text x="68" y="34" fill="#2B1557" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">LineageOS 14.1</text>
+  <text x="68" y="50" fill="#4F378B" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Custom ROM</text>
+
+  <!-- Tatlı Minik Süsler -->
+  <path d="M204 17 Q204 22 209 22 Q204 22 204 27 Q204 22 199 22 Q204 22 204 17 Z" fill="#FFFFFF" />
+  <circle cx="208" cy="50" r="2.8" fill="#4F378B" />
+
+  <!-- Sağ Ok Rozeti -->
+  <circle cx="236" cy="36" r="15" fill="#381E72" />
+  <path d="M232 40 L240 32 M234 32 H240 V38" stroke="#EADDFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
