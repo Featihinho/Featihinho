@@ -18,17 +18,13 @@
   <text x="74" y="34" fill="#162E0B" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">LineageOS 18.1</text>
   <text x="74" y="51" fill="#2E4D1F" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Android 11</text>
 
-  <!-- Minik Süsler: 4 Yapraklı M3 Çiçek + Parıltı -->
-  <g transform="translate(306, 25)">
-    <circle cx="-3.6" cy="-3.6" r="4.5" fill="#2A461D" />
-    <circle cx="3.6" cy="-3.6" r="4.5" fill="#2A461D" />
-    <circle cx="-3.6" cy="3.6" r="4.5" fill="#2A461D" />
-    <circle cx="3.6" cy="3.6" r="4.5" fill="#2A461D" />
-    <circle cx="0" cy="0" r="2.8" fill="#F6B0F2" />
+  <!-- Uyumlu Yeşil Tonal Süsler -->
+  <g transform="translate(306, 25) scale(0.42)">
+    <path d="M 0 -14 C 3 -14, 12 -3, 12 0 C 12 3, 3 14, 0 14 C -3 14, -12 3, -12 0 C -12 -3, -3 -14, 0 -14 Z" fill="#5A8C42" />
   </g>
-  <path d="M326 42 Q326 48 332 48 Q326 48 326 54 Q326 48 320 48 Q326 48 326 42 Z" fill="#FFFFFF" />
   <rect x="328" y="21" width="14" height="6.5" rx="3.25" fill="#82B665" transform="rotate(16 335 24.25)" />
-  <circle cx="304" cy="48" r="3.2" fill="#2A461D" />
+  <circle cx="304" cy="48" r="3" fill="#2A461D" />
+  <path d="M326 42 Q326 48 332 48 Q326 48 326 54 Q326 48 320 48 Q326 48 326 42 Z" fill="#FFFFFF" />
 
   <!-- Sağ Ok Rozeti -->
   <circle cx="374" cy="36" r="16" fill="#2A461D" />
