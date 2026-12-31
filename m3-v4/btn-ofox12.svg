@@ -12,8 +12,8 @@
   </g>
 
   <!-- Metin -->
-  <text x="68" y="34" fill="#421247" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">OrangeFox 12.1</text>
-  <text x="68" y="50" fill="#6D2C74" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500">Android 12.1</text>
+  <text x="68" y="34" fill="#421247" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">OrangeFox R12.0</text>
+  <text x="68" y="50" fill="#6D2C74" font-family="Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500">Custom Recovery</text>
 
   <!-- Minik Süsler -->
   <path d="M204 17 Q204 22 209 22 Q204 22 204 27 Q204 22 199 22 Q204 22 204 17 Z" fill="#FFFFFF" />
